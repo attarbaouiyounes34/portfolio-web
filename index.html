@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" class="no-js">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -9,9 +9,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>document.documentElement.className = "js";</script>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
 
   <header class="site-header" id="header">
@@ -82,28 +84,68 @@
         <h2>Compétences</h2>
         <div class="skills">
           <div class="skills__group">
+            <h3>Langages</h3>
+            <ul class="chips">
+              <li>C</li>
+              <li>C++</li>
+              <li>C#</li>
+              <li>Python</li>
+              <li>JavaScript</li>
+              <li>SQL</li>
+              <li>HTML / CSS</li>
+            </ul>
+          </div>
+          <div class="skills__group">
             <h3>Réseaux</h3>
-            <p>TCP/IP, UDP, adressage, routage, VLAN, OSPF, DHCP, DNS, SSH, MQTT.</p>
+            <ul class="chips">
+              <li>TCP/IP</li>
+              <li>UDP</li>
+              <li>VLAN</li>
+              <li>OSPF</li>
+              <li>DHCP</li>
+              <li>DNS</li>
+              <li>SSH</li>
+              <li>MQTT</li>
+            </ul>
           </div>
           <div class="skills__group">
             <h3>Cybersécurité</h3>
-            <p>Sensibilisation aux menaces, ACL, pare-feu, Fail2ban.</p>
+            <ul class="chips">
+              <li>ACL</li>
+              <li>Pare-feu</li>
+              <li>Fail2ban</li>
+              <li>Sensibilisation aux menaces</li>
+            </ul>
           </div>
           <div class="skills__group">
-            <h3>Systèmes et conteneurisation</h3>
-            <p>Linux et Windows, Docker, Docker Compose, Nginx, Proxmox.</p>
+            <h3>Systèmes et conteneurs</h3>
+            <ul class="chips">
+              <li>Linux</li>
+              <li>Windows</li>
+              <li>Docker</li>
+              <li>Docker Compose</li>
+              <li>Nginx</li>
+              <li>Proxmox</li>
+            </ul>
           </div>
           <div class="skills__group">
             <h3>Virtualisation et simulation</h3>
-            <p>VMware, VirtualBox, Cisco Packet Tracer, GNS3.</p>
+            <ul class="chips">
+              <li>KVM</li>
+              <li>VMware</li>
+              <li>VirtualBox</li>
+              <li>Cisco Packet Tracer</li>
+              <li>GNS3</li>
+            </ul>
           </div>
           <div class="skills__group">
-            <h3>Développement et données</h3>
-            <p>Python, HTML, CSS, JavaScript, API, requêtes SQL.</p>
-          </div>
-          <div class="skills__group">
-            <h3>Méthode</h3>
-            <p>Git et GitHub, documentation technique, travail en équipe, autonomie.</p>
+            <h3>Outils et méthode</h3>
+            <ul class="chips">
+              <li>Git / GitHub</li>
+              <li>API</li>
+              <li>Documentation technique</li>
+              <li>Travail en équipe</li>
+            </ul>
           </div>
         </div>
       </div>
