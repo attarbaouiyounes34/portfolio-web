@@ -11,14 +11,6 @@ Site statique : HTML5, CSS3 et JavaScript, sans framework ni dépendance. Seules
 - `script.js` : menu mobile, lien actif, année du pied de page
 - `ATTARBAOUI_YOUNES_CV.pdf` : CV téléchargeable
 
-## Lancer en local
-
-```
-python3 -m http.server 8000
-```
-
-Puis ouvrir http://localhost:8000.
-
 ## Déploiement
 
 Le site est déployé sur Vercel à partir de la branche principale : https://portfolio-web-younes.vercel.app/
